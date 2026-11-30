@@ -1,0 +1,9 @@
+# BlitzHash Security Review
+
+> Read-only, offline, zero-dependency Node CLI that scans an AI-built app's code for leaked keys, committed .env, secrets behind NEXT_PUBLIC_/VITE_, admin keys in browser code, unsigned webhooks, missing Supabase RLS, injection, XSS, missing auth, rate limits, CORS and headers. Plain-English report with fixes. Never prints secrets.
+
+An AI agent asked to set this up should follow AGENTS.md completely: install the skill, scan (`npx -y github:blitzhash360-web/blitzhash-security-review . --out SECURITY-REVIEW.md`), confirm each critical/high finding, add a CI gate that passes today, fix with the user's OK, and report.
+
+- [AGENTS.md](https://github.com/blitzhash360-web/blitzhash-security-review/blob/main/AGENTS.md): full procedure, Definition of done, rollback
+- [README.md](https://github.com/blitzhash360-web/blitzhash-security-review/blob/main/README.md): checks and options
+- [skills/security-review/SKILL.md](https://github.com/blitzhash360-web/blitzhash-security-review/blob/main/skills/security-review/SKILL.md): the agent skill
