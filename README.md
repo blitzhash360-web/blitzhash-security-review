@@ -111,9 +111,9 @@ A scanner catches the common, obvious mistakes. It reads code, so it can't see:
 - **Edge protection:** WAF rules, bot protection, per-user spend caps on AI and email.
 - **Resilience:** backups you've actually restored, monitoring and alerting, load and cost testing before a launch spike.
 
-That's the work a senior engineer does by hand. **Want one to look at yours? Free assessment at [blitzhash.com](https://blitzhash.com).**
+That's the work a senior engineer does by hand. **Want one to look at yours? Book a 15-minute launch review at [blitzhash.com/check](https://blitzhash.com/check?utm_source=github&utm_medium=readme&utm_campaign=blitzhash-security-review).**
 
-## More free tools from BlitzHash
+## More free and open-source tools from BlitzHash
 
 - [blitzhash-launch-ready-check](https://github.com/blitzhash360-web/blitzhash-launch-ready-check): scan a *live URL* for headers, exposed files and launch basics.
 - [supabase-rls-check](https://github.com/blitzhash360-web/supabase-rls-check): deep check of Supabase Row Level Security.
@@ -132,4 +132,4 @@ Checks are heuristics: they can miss things and occasionally flag something that
 
 ---
 
-**Built by BlitzHash: need a senior team to check or scale your AI-built app? Free assessment at https://blitzhash.com**
+Want a person to read your results? 15-minute launch review: [blitzhash.com/check?utm_source=github&utm_medium=readme&utm_campaign=blitzhash-security-review](https://blitzhash.com/check?utm_source=github&utm_medium=readme&utm_campaign=blitzhash-security-review)
